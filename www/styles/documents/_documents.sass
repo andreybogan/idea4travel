@@ -1,0 +1,51 @@
+@charset "UTF-8"
+
+.document
+  padding: 15px 10px 60px 10px
+  @media only screen and (min-width: $mobile-content-width)
+    padding: 15px 15px 60px 15px
+  @media only screen and (min-width: $tablet-average-content-width)
+    padding: 15px 20px 70px 20px
+  @media only screen and (min-width: $tablet-content-width)
+    padding: 15px 30px 70px 30px
+  @media only screen and (min-width: $desktop-content-width + 40px)
+    padding: 15px 10px 70px 10px
+
+  .block-title
+    margin-left: -5px
+
+  .document__date
+    color: $main-blue-color
+    font-size: 13px
+    font-weight: 600
+    margin-top: 20px
+
+  .link
+    font-size: 15px
+
+  .document__text
+    margin-top: 20px
+    margin-bottom: 40px
+
+    h3
+      font-size: 20px
+      font-weight: 600
+      margin-top: 25px
+      span
+        font-size: 18px
+        padding-right: 5px
+
+    .document__title
+      font-size: 15px
+      //color: $font-grey-color
+      font-weight: 600
+
+    p
+      font-size: 15px
+      font-weight: 300
+      margin: 12px 0
+      line-height: 1.3em
+
+    .document__note
+      //font-size: 14px
+      margin: 0 0 3px 0

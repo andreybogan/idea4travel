@@ -1,0 +1,15 @@
+{
+    "autoload": {
+        "psr-4": {
+            "app\\": ""
+        }
+    },
+    "require": {
+        "ext-pdo": "*",
+        "ext-mbstring": "*",
+        "ext-json": "*",
+        "ext-imagick": "*",
+        "ext-intl": "*",
+        "phpmailer/phpmailer": "^6.1"
+    }
+}

@@ -1,0 +1,68 @@
+/* RESOLUTION SETTINGS START*/
+/* FONTS =========================================*/
+/* COLORS =====================================*/
+/*====================*/
+/*====================*/
+/*====================*/
+/* SHADOWS =========================================*/
+.document {
+  padding: 15px 10px 60px 10px;
+}
+@media only screen and (min-width: 479px) {
+  .document {
+    padding: 15px 15px 60px 15px;
+  }
+}
+@media only screen and (min-width: 630px) {
+  .document {
+    padding: 15px 20px 70px 20px;
+  }
+}
+@media only screen and (min-width: 767px) {
+  .document {
+    padding: 15px 30px 70px 30px;
+  }
+}
+@media only screen and (min-width: 1320px) {
+  .document {
+    padding: 15px 10px 70px 10px;
+  }
+}
+.document .block-title {
+  margin-left: -5px;
+}
+.document .document__date {
+  color: #00b8e3;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+.document .link {
+  font-size: 15px;
+}
+.document .document__text {
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+.document .document__text h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 25px;
+}
+.document .document__text h3 span {
+  font-size: 18px;
+  padding-right: 5px;
+}
+.document .document__text .document__title {
+  font-size: 15px;
+  font-weight: 600;
+}
+.document .document__text p {
+  font-size: 15px;
+  font-weight: 300;
+  margin: 12px 0;
+  line-height: 1.3em;
+}
+.document .document__text .document__note {
+  margin: 0 0 3px 0;
+}

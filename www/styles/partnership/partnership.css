@@ -1,0 +1,302 @@
+/* RESOLUTION SETTINGS START*/
+/* FONTS =========================================*/
+/* COLORS =====================================*/
+/*====================*/
+/*====================*/
+/*====================*/
+/* SHADOWS =========================================*/
+.partnership {
+  padding: 15px 10px 60px 10px;
+}
+@media only screen and (min-width: 479px) {
+  .partnership {
+    padding: 15px 15px 60px 10px;
+  }
+}
+@media only screen and (min-width: 630px) {
+  .partnership {
+    padding: 15px 20px 70px 15px;
+  }
+}
+@media only screen and (min-width: 767px) {
+  .partnership {
+    padding: 15px 30px 70px 25px;
+  }
+}
+@media only screen and (min-width: 1320px) {
+  .partnership {
+    padding: 15px 10px 70px 5px;
+  }
+}
+.partnership .block-title {
+  margin-left: -5px;
+}
+.partnership .content-block {
+  margin-top: 23px;
+  margin-bottom: 28px;
+}
+.partnership h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+.partnership p {
+  font-size: 15px;
+  line-height: 1.3em;
+  margin: 4px 0 0 0;
+  font-weight: 300;
+}
+.partnership .btn-blue {
+  margin-top: 70px;
+  margin-right: auto;
+  margin-left: auto;
+}
+.partnership .link {
+  display: flex;
+  justify-content: center;
+}
+
+.authorization {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  margin-bottom: 50px;
+  padding: 0 5%;
+}
+@media only screen and (min-width: 630px) {
+  .authorization {
+    margin-top: 40px;
+    margin-bottom: 70px;
+  }
+}
+@media only screen and (min-width: 767px) {
+  .authorization {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    margin-bottom: 100px;
+  }
+}
+.authorization .login,
+.authorization .register {
+  flex: 1;
+  width: 100%;
+  min-width: 300px;
+  max-width: 360px;
+}
+.authorization .form-comment {
+  padding-left: 10px;
+}
+
+.authorization__form {
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  border: 0.5px solid #ebeef2;
+  box-shadow: 0 2px 3px 0px rgba(0, 0, 0, 0.15);
+  -webkit-box-shadow: 0 2px 3px 0px rgba(0, 0, 0, 0.15);
+  -moz-box-shadow: 0 2px 3px 0px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s linear;
+}
+.authorization__form:first-child {
+  margin-bottom: 40px;
+}
+@media only screen and (min-width: 767px) {
+  .authorization__form {
+    margin: 0 4%;
+  }
+}
+.authorization__form .info-field__head {
+  display: inline-block;
+  color: #818d99;
+  text-transform: lowercase;
+  font-size: 14px;
+  padding-bottom: 2px;
+  font-weight: 400;
+}
+.authorization__form.register {
+  position: relative;
+  padding: 15px 25px 40px 25px;
+}
+@media only screen and (min-width: 1000px) {
+  .authorization__form.register {
+    padding: 20px 35px 40px 35px;
+  }
+}
+.authorization__form.login {
+  padding: 15px 25px 35px 25px;
+}
+@media only screen and (min-width: 1000px) {
+  .authorization__form.login {
+    padding: 20px 35px 30px 35px;
+  }
+}
+.authorization__form.login p {
+  padding-top: 10px;
+}
+.authorization__form form {
+  margin: 0 auto;
+  padding: 0 5px;
+}
+.authorization__form form input[type=text],
+.authorization__form form input[type=tel],
+.authorization__form form input[type=email],
+.authorization__form form input[type=password] {
+  width: 100%;
+  margin-bottom: 3px;
+}
+.authorization__form form #name,
+.authorization__form form #surname {
+  text-transform: capitalize;
+}
+.authorization__form form label {
+  display: block;
+  padding-left: 10px;
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+.authorization__form form label[for=add-password] {
+  margin-top: 20px;
+}
+.authorization__form form .info-field__content {
+  color: #818d99;
+  line-height: 1.3em;
+  padding-bottom: 7px;
+}
+.authorization__form form button {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  margin-top: 35px;
+}
+.authorization__form form .agreement {
+  margin-top: 30px;
+}
+.authorization__form form .agreement div:first-child {
+  padding-left: 15px;
+  padding-bottom: 3px;
+  color: #818d99;
+  font-size: 16px;
+  font-weight: 300;
+}
+.authorization__form form .agreement div:last-child {
+  padding-left: 13px;
+}
+.authorization__form form .agreement label {
+  cursor: unset;
+  margin-top: 6px;
+}
+.authorization__form form .agreement label::before {
+  cursor: pointer;
+}
+.authorization__form form .agreement .link {
+  display: block;
+  line-height: 150%;
+  margin-left: 5px;
+}
+.authorization__form.login .link {
+  line-height: 150%;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.activation {
+  margin-top: 30px;
+  margin-bottom: 50px;
+  padding: 0 5%;
+}
+@media only screen and (min-width: 479px) {
+  .activation {
+    margin-top: 40px;
+  }
+}
+@media only screen and (min-width: 630px) {
+  .activation {
+    padding: 0;
+    margin-bottom: 100px;
+  }
+}
+
+.activation__form {
+  min-width: 300px;
+  max-width: 400px;
+  background-color: #f6f6f6;
+  border-radius: 12px;
+  margin: 0 auto;
+  padding: 20px 30px 40px 30px;
+  border: 0.5px solid #ebeef2;
+  box-shadow: 0 2px 3px 0px rgba(0, 0, 0, 0.15);
+  -webkit-box-shadow: 0 2px 3px 0px rgba(0, 0, 0, 0.15);
+  -moz-box-shadow: 0 2px 3px 0px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s linear;
+}
+@media only screen and (min-width: 479px) {
+  .activation__form {
+    padding: 20px 45px 45px 45px;
+  }
+}
+.activation__form form {
+  padding: 0 5px;
+}
+.activation__form .info-field__box:first-child {
+  margin-top: 20px;
+}
+.activation__form .info-field__box:first-child .info-field__head {
+  margin-bottom: 2px;
+}
+.activation__form .info-field__box {
+  margin-bottom: 27px;
+}
+.activation__form .info-field__head {
+  padding-left: 10px;
+  opacity: 1;
+}
+.activation__form .help {
+  top: -12px;
+  right: -3px;
+  opacity: 1;
+}
+.activation__form .help .top {
+  right: -23px;
+  top: 20px;
+}
+.activation__form .help .right {
+  top: -15px;
+  left: 20px;
+}
+.activation__form input[type=text] {
+  width: 100%;
+  margin-top: 3px;
+}
+.activation__form input[type=radio] + label {
+  display: block;
+  margin: 10px;
+}
+.activation__form input[type=radio]:not(:checked) + label {
+  font-weight: 300;
+  color: #818d99;
+}
+.activation__form input[type=radio]:checked + label {
+  font-weight: 400;
+  color: #2c3e50;
+}
+.activation__form .info-field__content {
+  display: flex;
+  align-items: center;
+  margin-left: 4px;
+}
+.activation__form .info-field__text {
+  color: #818d99;
+  padding-left: 12px;
+  padding-top: 5px;
+  margin-bottom: 7px;
+}
+.activation__form input[type=checkbox] + label {
+  margin-right: 5px;
+  margin-left: 9px;
+}
+.activation__form button {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  margin-top: 40px;
+}

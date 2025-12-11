@@ -1,0 +1,85 @@
+@charset "UTF-8"
+
+.activation
+  margin-top: 30px
+  margin-bottom: 50px
+  padding: 0 5%
+  @media only screen and (min-width: $mobile-content-width)
+    margin-top: 40px
+  @media only screen and (min-width: $tablet-average-content-width)
+    padding: 0
+    margin-bottom: 100px
+
+.activation__form
+  min-width: 300px
+  max-width: 400px
+  background-color: $bkg-mid-grey-color
+  border-radius: 12px
+  margin: 0 auto
+  padding: 20px 30px 40px 30px
+  @include box-deep-shadow
+  transition: all 0.3s linear
+  @media only screen and (min-width: $mobile-content-width)
+    padding: 20px 45px 45px 45px
+
+  form
+    padding: 0 5px
+
+  .info-field__box:first-child
+    margin-top: 20px
+    .info-field__head
+      margin-bottom: 2px
+
+  .info-field__box
+    margin-bottom: 27px
+
+  .info-field__head
+    padding-left: 10px
+    opacity: 1
+
+  .help
+    top: -12px
+    right: -3px
+    opacity: 1
+    .top
+      right: -23px
+      top: 20px
+    .right
+      top: -15px
+      left: 20px
+
+  input[type="text"]
+    width: 100%
+    margin-top: 3px
+
+  input[type="radio"] + label
+    display: block
+    margin: 10px
+
+  input[type="radio"]:not(:checked) + label
+    font-weight: 300
+    color: $font-grey-color
+  input[type="radio"]:checked + label
+    font-weight: 400
+    color: $main-font-color
+
+  .info-field__content
+    display: flex
+    align-items: center
+    margin-left: 4px
+
+  .info-field__text
+    color: $font-grey-color
+    padding-left: 12px
+    padding-top: 5px
+    margin-bottom: 7px
+
+  input[type='checkbox'] + label
+    margin-right: 5px
+    margin-left: 9px
+
+  button
+    display: flex
+    justify-content: center
+    margin: 0 auto
+    margin-top: 40px
